@@ -89,7 +89,7 @@
 - [ ] T029 Integrar routers principais em `backend/app/main.py` com documentação automática OpenAPI (`/docs` e `/redoc`)
 - [ ] T030 [P] Executar suíte completa de testes com `pytest` e gerar relatório de cobertura
 - [ ] T031 Executar cenário de validação completo descrito em `specs/001-fontes-e-rastreabilidade/quickstart.md`
-- [ ] T032 Executar `/speckit-analyze` para validação de consistência entre spec, plan e tasks
+- [x] T032 Executar `/speckit-analyze` para validação de consistência entre spec, plan e tasks
 
 ---
 
